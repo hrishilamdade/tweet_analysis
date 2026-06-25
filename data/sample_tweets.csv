@@ -1,0 +1,201 @@
+tweet_id,username,timestamp,content,likes,retweets,replies,hashtags,mentions,query
+sample_sensex_250,swingtrader99,2026-06-24 10:33:43.553329+00:00,Sensex short setup. $ADANIENT #sensex #stockmarket,144,37,13,['sensex' 'stockmarket'],[],#sensex
+sample_intraday_321,priya_invests,2026-06-24 05:09:43.562044+00:00,"breakout above resistance on Nifty, watch 1450 today #intraday #trading",76,7,4,['intraday' 'trading'],[],#intraday
+sample_nifty50_335,the_quant_desk,2026-06-24 13:10:43.545561+00:00,Sensex breaking support. $ADANIENT #nifty50 #fno,3,0,0,['nifty50' 'fno'],[],#nifty50
+sample_sensex_400,the_quant_desk,2026-06-24 15:41:43.553329+00:00,Nifty heavy selling. $WIPRO #sensex #nse,54,9,5,['sensex' 'nse'],[],#sensex
+sample_nifty50_484,chartmaster,2026-06-24 01:31:43.545561+00:00,"$RELIANCE uptrend intact, target 2130 #nifty50",14,3,0,['nifty50'],[],#nifty50
+sample_banknifty_496,chartmaster,2026-06-24 02:20:43.558493+00:00,"looking weak on FinNifty, watch 790 today #banknifty #sharemarket",5,0,0,['banknifty' 'sharemarket'],[],#banknifty
+sample_nifty50_389,swingtrader99,2026-06-24 04:44:43.545561+00:00,"breakout above resistance on FinNifty, watch 2250 today #nifty50 #stockmarket",4,0,0,['nifty50' 'stockmarket'],[],#nifty50
+sample_sensex_532,swingtrader99,2026-06-24 05:07:43.553329+00:00,"$HDFCBANK near 1445, bullish setup #sensex",13,1,1,['sensex'],[],#sensex
+sample_banknifty_35,trader_raj,2026-06-24 10:29:43.558493+00:00,"$TCS buy the dip, target 1255 #banknifty",10,2,1,['banknifty'],[],#banknifty
+sample_nifty50_403,swingtrader99,2026-06-24 15:10:43.545561+00:00,"$MARUTI uptrend intact, target 1110 #nifty50",12,1,0,['nifty50'],[],#nifty50
+sample_intraday_355,fno_king,2026-06-24 08:33:43.562044+00:00,"breakout above resistance on Sensex, watch 1170 today #intraday #stockmarket",51,13,5,['intraday' 'stockmarket'],[],#intraday
+sample_nifty50_65,trader_raj,2026-06-24 03:20:43.545561+00:00,"$TATAMOTORS near 1020, bullish setup #nifty50",4,0,0,['nifty50'],[],#nifty50
+sample_banknifty_191,marketguru_in,2026-06-24 13:21:43.558493+00:00,"$AXISBANK expiry day volatility, target 1485 #banknifty",44,3,4,['banknifty'],[],#banknifty
+sample_intraday_524,intraday_ninja,2026-06-24 05:30:43.562044+00:00,"$WIPRO near 2050, short setup #intraday",4,0,0,['intraday'],[],#intraday
+sample_sensex_536,intraday_ninja,2026-06-24 14:12:43.553329+00:00,"$ADANIENT near 1155, target hit ✅ #sensex",1,0,0,['sensex'],[],#sensex
+sample_banknifty_293,fno_king,2026-06-24 07:47:43.558493+00:00,"$TATAMOTORS consolidating in a range, target 985 #banknifty",1,0,0,['banknifty'],[],#banknifty
+sample_sensex_470,fno_king,2026-06-24 12:09:43.553329+00:00,"$AXISBANK near 1770, breakout above resistance #sensex",6,1,0,['sensex'],[],#sensex
+sample_intraday_314,intraday_ninja,2026-06-24 13:28:43.562044+00:00,"bullish setup on BankNifty, watch 1890 today #intraday #fno",75,10,7,['intraday' 'fno'],[],#intraday
+sample_sensex_454,nifty_bull,2026-06-24 15:52:43.553329+00:00,"$WIPRO near 515, correction coming 📉 #sensex",41,9,1,['sensex'],[],#sensex
+sample_sensex_253,the_quant_desk,2026-06-24 11:38:43.553329+00:00,"$ICICIBANK looking weak, target 925 #sensex",19,5,2,['sensex'],[],#sensex
+sample_banknifty_99,nifty_bull,2026-06-24 14:29:43.558493+00:00,FinNifty accumulate here. $TCS #banknifty #trading,3,0,0,['banknifty' 'trading'],[],#banknifty
+sample_intraday_437,swingtrader99,2026-06-24 05:06:43.562044+00:00,Nifty target hit ✅. $TATAMOTORS #intraday #nse,5,1,0,['intraday' 'nse'],[],#intraday
+sample_sensex_489,intraday_ninja,2026-06-24 16:05:43.553329+00:00,"$TCS near 620, looking weak #sensex",41,3,4,['sensex'],[],#sensex
+sample_banknifty_81,trader_raj,2026-06-24 10:16:43.558493+00:00,"$MARUTI near 1565, book profits #banknifty",22,6,1,['banknifty'],[],#banknifty
+sample_sensex_345,priya_invests,2026-06-24 10:55:43.553329+00:00,Nifty buy the dip. $ICICIBANK #sensex #stockmarket,5,0,0,['sensex' 'stockmarket'],[],#sensex
+sample_sensex_446,the_quant_desk,2026-06-24 13:18:43.553329+00:00,"$TCS sideways today, target 1715 #sensex",4,1,0,['sensex'],[],#sensex
+sample_intraday_107,the_quant_desk,2026-06-24 08:03:43.562044+00:00,"accumulate here on FinNifty, watch 955 today #intraday #optionstrading",21,2,1,['intraday' 'optionstrading'],[],#intraday
+sample_banknifty_104,trader_raj,2026-06-24 14:53:43.558493+00:00,"$RELIANCE near 685, accumulate here #banknifty",8,1,0,['banknifty'],[],#banknifty
+sample_banknifty_190,marketguru_in,2026-06-24 08:57:43.558493+00:00,Sensex uptrend intact. $WIPRO #banknifty #nse,4,0,0,['banknifty' 'nse'],[],#banknifty
+sample_sensex_79,fno_king,2026-06-24 06:02:43.553329+00:00,"$ADANIENT bullish setup, target 730 #sensex",11,2,0,['sensex'],[],#sensex
+sample_nifty50_169,the_quant_desk,2026-06-24 09:44:43.545561+00:00,"bullish setup on Sensex, watch 2295 today #nifty50 #optionstrading",37,8,3,['nifty50' 'optionstrading'],[],#nifty50
+sample_nifty50_120,marketguru_in,2026-06-24 07:40:43.545561+00:00,"$HDFCBANK target hit ✅, target 2100 #nifty50",9,1,0,['nifty50'],[],#nifty50
+sample_intraday_447,trader_raj,2026-06-24 03:31:43.562044+00:00,"target hit ✅ on BankNifty, watch 1470 today #intraday #trading",123,21,9,['intraday' 'trading'],[],#intraday
+sample_sensex_217,the_quant_desk,2026-06-24 07:50:43.553329+00:00,"buy the dip on Nifty, watch 2290 today #sensex #stockmarket",3,0,0,['sensex' 'stockmarket'],[],#sensex
+sample_intraday_343,swingtrader99,2026-06-24 07:30:43.562044+00:00,BankNifty looking weak. $SBIN #intraday #stockmarket,54,10,1,['intraday' 'stockmarket'],[],#intraday
+sample_intraday_290,the_quant_desk,2026-06-24 15:28:43.562044+00:00,"$INFY wait for confirmation, target 1485 #intraday",5,1,0,['intraday'],[],#intraday
+sample_sensex_356,priya_invests,2026-06-24 07:16:43.553329+00:00,FinNifty target hit ✅. $BAJFINANCE #sensex #sharemarket,11,2,1,['sensex' 'sharemarket'],[],#sensex
+sample_banknifty_348,fno_king,2026-06-24 06:56:43.558493+00:00,"$AXISBANK target hit ✅, target 485 #banknifty",14,4,1,['banknifty'],[],#banknifty
+sample_sensex_63,fno_king,2026-06-24 02:56:43.553329+00:00,"heavy selling on Nifty, watch 955 today #sensex #fno",47,7,4,['sensex' 'fno'],[],#sensex
+sample_sensex_206,chartmaster,2026-06-24 18:37:43.553329+00:00,Sensex breakout above resistance. $HDFCBANK #sensex #sharemarket,14,2,0,['sensex' 'sharemarket'],[],#sensex
+sample_intraday_192,trader_raj,2026-06-24 00:45:43.562044+00:00,"$BAJFINANCE looking weak, target 795 #intraday",8,1,0,['intraday'],[],#intraday
+sample_sensex_459,priya_invests,2026-06-24 11:13:43.553329+00:00,Sensex stop loss hit ❌. $INFY #sensex #stockmarket,16,3,0,['sensex' 'stockmarket'],[],#sensex
+sample_sensex_283,intraday_ninja,2026-06-24 10:01:43.553329+00:00,BankNifty breakout above resistance. $HDFCBANK #sensex #trading,30,4,4,['sensex' 'trading'],[],#sensex
+sample_sensex_234,chartmaster,2026-06-23 23:53:43.553329+00:00,"$BAJFINANCE looking weak, target 520 #sensex",0,0,0,['sensex'],[],#sensex
+sample_sensex_69,trader_raj,2026-06-24 09:51:43.553329+00:00,"$WIPRO wait for confirmation, target 1990 #sensex",59,10,7,['sensex'],[],#sensex
+sample_sensex_374,intraday_ninja,2026-06-24 08:32:43.553329+00:00,"$SBIN near 380, momentum building 📈 #sensex",8,0,1,['sensex'],[],#sensex
+sample_banknifty_55,chartmaster,2026-06-24 08:32:43.558493+00:00,"$WIPRO heavy selling, target 1390 #banknifty",4,1,0,['banknifty'],[],#banknifty
+sample_sensex_294,priya_invests,2026-06-24 12:41:43.553329+00:00,Nifty buy the dip. $WIPRO #sensex #stockmarket,4,0,0,['sensex' 'stockmarket'],[],#sensex
+sample_nifty50_241,swingtrader99,2026-06-24 11:56:43.545561+00:00,Sensex expiry day volatility. $BAJFINANCE #nifty50 #optionstrading,0,0,0,['nifty50' 'optionstrading'],[],#nifty50
+sample_sensex_26,intraday_ninja,2026-06-24 07:06:43.553329+00:00,BankNifty strong buy 🚀. $ICICIBANK #sensex #stockmarket,6,0,0,['sensex' 'stockmarket'],[],#sensex
+sample_nifty50_292,nifty_bull,2026-06-24 14:25:43.545561+00:00,Sensex looking weak. $AXISBANK #nifty50 #optionstrading,1,0,0,['nifty50' 'optionstrading'],[],#nifty50
+sample_nifty50_126,swingtrader99,2026-06-24 03:26:43.545561+00:00,"heavy selling on Sensex, watch 2295 today #nifty50 #stockmarket",0,0,0,['nifty50' 'stockmarket'],[],#nifty50
+sample_sensex_288,nifty_bull,2026-06-24 12:10:43.553329+00:00,"expiry day volatility on BankNifty, watch 1365 today #sensex #trading",19,4,0,['sensex' 'trading'],[],#sensex
+sample_intraday_353,priya_invests,2026-06-24 07:59:43.562044+00:00,"$TATAMOTORS near 395, sideways today #intraday",39,8,5,['intraday'],[],#intraday
+sample_intraday_346,nifty_bull,2026-06-24 15:45:43.562044+00:00,"$ICICIBANK sideways today, target 1900 #intraday",1,0,0,['intraday'],[],#intraday
+sample_sensex_341,trader_raj,2026-06-24 12:56:43.553329+00:00,"uptrend intact on BankNifty, watch 265 today #sensex #trading",1,0,0,['sensex' 'trading'],[],#sensex
+sample_sensex_301,priya_invests,2026-06-24 06:27:43.553329+00:00,Sensex target hit ✅. $TATAMOTORS #sensex #fno,8,0,0,['sensex' 'fno'],[],#sensex
+sample_banknifty_131,marketguru_in,2026-06-24 05:00:43.558493+00:00,"$MARUTI breaking support, target 1435 #banknifty",18,1,2,['banknifty'],[],#banknifty
+sample_banknifty_269,nifty_bull,2026-06-24 14:59:43.558493+00:00,Nifty heavy selling. $INFY #banknifty #sharemarket,25,6,2,['banknifty' 'sharemarket'],[],#banknifty
+sample_sensex_361,trader_raj,2026-06-24 07:52:43.553329+00:00,"$BAJFINANCE near 2215, breakout above resistance #sensex",5,1,0,['sensex'],[],#sensex
+sample_banknifty_152,the_quant_desk,2026-06-24 04:16:43.558493+00:00,"bearish divergence on Nifty, watch 440 today #banknifty #stockmarket",27,6,2,['banknifty' 'stockmarket'],[],#banknifty
+sample_intraday_162,the_quant_desk,2026-06-24 04:57:43.562044+00:00,Nifty stop loss hit ❌. $RELIANCE #intraday #nse,78,13,2,['intraday' 'nse'],[],#intraday
+sample_banknifty_93,priya_invests,2026-06-24 16:08:43.558493+00:00,FinNifty bearish divergence. $BAJFINANCE #banknifty #nse,7,1,0,['banknifty' 'nse'],[],#banknifty
+sample_intraday_342,priya_invests,2026-06-24 06:41:43.562044+00:00,"$TATAMOTORS near 305, momentum building 📈 #intraday",38,4,1,['intraday'],[],#intraday
+sample_intraday_112,swingtrader99,2026-06-24 11:55:43.562044+00:00,"uptrend intact on Nifty, watch 940 today #intraday #trading",74,19,1,['intraday' 'trading'],[],#intraday
+sample_intraday_191,the_quant_desk,2026-06-24 09:03:43.562044+00:00,FinNifty short setup. $ADANIENT #intraday #nse,6,1,0,['intraday' 'nse'],[],#intraday
+sample_nifty50_268,fno_king,2026-06-24 07:37:43.545561+00:00,"$SBIN bullish setup, target 1330 #nifty50",0,0,0,['nifty50'],[],#nifty50
+sample_intraday_182,marketguru_in,2026-06-24 08:42:43.562044+00:00,"$TATAMOTORS breakout above resistance, target 1320 #intraday",17,3,0,['intraday'],[],#intraday
+sample_intraday_487,trader_raj,2026-06-24 07:10:43.562044+00:00,"$MARUTI near 1295, consolidating in a range #intraday",8,2,0,['intraday'],[],#intraday
+sample_banknifty_22,priya_invests,2026-06-24 13:36:43.558493+00:00,"$BAJFINANCE bullish setup, target 635 #banknifty",5,0,0,['banknifty'],[],#banknifty
+sample_intraday_336,priya_invests,2026-06-24 06:06:43.562044+00:00,Sensex correction coming 📉. $INFY #intraday #optionstrading,48,13,6,['intraday' 'optionstrading'],[],#intraday
+sample_sensex_212,nifty_bull,2026-06-24 16:27:43.553329+00:00,"$SBIN near 725, uptrend intact #sensex",9,1,0,['sensex'],[],#sensex
+sample_banknifty_47,trader_raj,2026-06-24 12:38:43.558493+00:00,"लंबी अवधि के लिए अच्छा है on Sensex, watch 1765 today #banknifty #trading",40,4,5,['banknifty' 'trading'],[],#banknifty
+sample_nifty50_111,swingtrader99,2026-06-24 13:05:43.545561+00:00,"$SBIN target hit ✅, target 1915 #nifty50",9,0,1,['nifty50'],[],#nifty50
+sample_nifty50_56,trader_raj,2026-06-24 12:37:43.545561+00:00,"$SBIN गिरावट पर खरीदारी करें, target 2320 #nifty50",9,1,0,['nifty50'],[],#nifty50
+sample_intraday_260,the_quant_desk,2026-06-24 09:42:43.562044+00:00,"$AXISBANK near 1650, expiry day volatility #intraday",17,2,2,['intraday'],[],#intraday
+sample_sensex_422,intraday_ninja,2026-06-24 02:01:43.553329+00:00,"गिरावट पर खरीदारी करें on FinNifty, watch 170 today #sensex #trading",14,1,1,['sensex' 'trading'],[],#sensex
+sample_nifty50_165,nifty_bull,2026-06-24 13:41:43.545561+00:00,"$ADANIENT near 1615, breakout above resistance #nifty50",29,7,3,['nifty50'],[],#nifty50
+sample_intraday_263,priya_invests,2026-06-24 18:01:43.562044+00:00,BankNifty target hit ✅. $TATAMOTORS #intraday #fno,4,0,0,['intraday' 'fno'],[],#intraday
+sample_intraday_28,nifty_bull,2026-06-24 15:53:43.562044+00:00,"short setup on Nifty, watch 2230 today #intraday #sharemarket",1,0,0,['intraday' 'sharemarket'],[],#intraday
+sample_nifty50_205,marketguru_in,2026-06-24 12:30:43.545561+00:00,"$HDFCBANK near 2495, buy the dip #nifty50",1,0,0,['nifty50'],[],#nifty50
+sample_sensex_316,chartmaster,2026-06-24 12:31:43.553329+00:00,"bearish divergence on BankNifty, watch 2005 today #sensex #sharemarket",3,0,0,['sensex' 'sharemarket'],[],#sensex
+sample_sensex_436,fno_king,2026-06-24 12:29:43.553329+00:00,FinNifty sideways today. $TCS #sensex #fno,2,0,0,['sensex' 'fno'],[],#sensex
+sample_sensex_18,trader_raj,2026-06-24 12:46:43.553329+00:00,"लंबी अवधि के लिए अच्छा है on Nifty, watch 1250 today #sensex #fno",19,4,1,['sensex' 'fno'],[],#sensex
+sample_sensex_331,chartmaster,2026-06-24 05:20:43.553329+00:00,Nifty target hit ✅. $INFY #sensex #trading,65,15,4,['sensex' 'trading'],[],#sensex
+sample_intraday_234,priya_invests,2026-06-24 13:32:43.562044+00:00,"$INFY near 2010, breakout above resistance #intraday",1,0,0,['intraday'],[],#intraday
+sample_sensex_72,priya_invests,2026-06-24 17:17:43.553329+00:00,"book profits on BankNifty, watch 1745 today #sensex #fno",3,0,0,['sensex' 'fno'],[],#sensex
+sample_sensex_338,chartmaster,2026-06-24 02:32:43.553329+00:00,BankNifty uptrend intact. $ADANIENT #sensex #trading,27,3,0,['sensex' 'trading'],[],#sensex
+sample_sensex_142,marketguru_in,2026-06-24 02:59:43.553329+00:00,FinNifty accumulate here. $TCS #sensex #optionstrading,5,0,0,['sensex' 'optionstrading'],[],#sensex
+sample_sensex_87,marketguru_in,2026-06-24 08:05:43.553329+00:00,"$AXISBANK accumulate here, target 1895 #sensex",11,1,1,['sensex'],[],#sensex
+sample_intraday_248,nifty_bull,2026-06-24 08:59:43.562044+00:00,FinNifty momentum building 📈. $TATAMOTORS #intraday #optionstrading,27,3,2,['intraday' 'optionstrading'],[],#intraday
+sample_nifty50_442,marketguru_in,2026-06-24 09:40:43.545561+00:00,"$BAJFINANCE near 1470, accumulate here #nifty50",2,0,0,['nifty50'],[],#nifty50
+sample_intraday_188,nifty_bull,2026-06-24 09:24:43.562044+00:00,"$TATAMOTORS consolidating in a range, target 2185 #intraday",15,0,1,['intraday'],[],#intraday
+sample_intraday_407,swingtrader99,2026-06-24 06:06:43.562044+00:00,BankNifty looking weak. $WIPRO #intraday #sharemarket,8,2,0,['intraday' 'sharemarket'],[],#intraday
+sample_sensex_61,trader_raj,2026-06-24 16:02:43.553329+00:00,"$TATAMOTORS wait for confirmation, target 275 #sensex",7,1,0,['sensex'],[],#sensex
+sample_sensex_154,intraday_ninja,2026-06-24 08:31:43.553329+00:00,"uptrend intact on Sensex, watch 1240 today #sensex #nse",60,17,8,['sensex' 'nse'],[],#sensex
+sample_nifty50_368,the_quant_desk,2026-06-24 13:05:43.545561+00:00,BankNifty breaking support. $TCS #nifty50 #fno,8,0,0,['nifty50' 'fno'],[],#nifty50
+sample_intraday_331,chartmaster,2026-06-24 11:54:43.562044+00:00,"looking weak on Nifty, watch 505 today #intraday #stockmarket",0,0,0,['intraday' 'stockmarket'],[],#intraday
+sample_intraday_118,swingtrader99,2026-06-24 09:38:43.562044+00:00,Sensex expiry day volatility. $TCS #intraday #nse,5,0,0,['intraday' 'nse'],[],#intraday
+sample_sensex_120,chartmaster,2026-06-24 14:26:43.553329+00:00,"$TCS bearish divergence, target 1520 #sensex",4,0,0,['sensex'],[],#sensex
+sample_sensex_486,nifty_bull,2026-06-24 10:00:43.553329+00:00,"target hit ✅ on Nifty, watch 545 today #sensex #optionstrading",26,6,1,['sensex' 'optionstrading'],[],#sensex
+sample_sensex_68,fno_king,2026-06-24 03:26:43.553329+00:00,"$ITC target hit ✅, target 1445 #sensex",15,3,0,['sensex'],[],#sensex
+sample_sensex_381,trader_raj,2026-06-24 15:31:43.553329+00:00,"buy the dip on Sensex, watch 915 today #sensex #trading",83,8,12,['sensex' 'trading'],[],#sensex
+sample_sensex_118,trader_raj,2026-06-24 08:03:43.553329+00:00,"$HDFCBANK near 1920, लंबी अवधि के लिए अच्छा है #sensex",9,2,0,['sensex'],[],#sensex
+sample_banknifty_21,swingtrader99,2026-06-24 03:59:43.558493+00:00,"$ADANIENT stop loss hit ❌, target 325 #banknifty",0,0,0,['banknifty'],[],#banknifty
+sample_sensex_493,trader_raj,2026-06-24 10:33:43.553329+00:00,BankNifty short setup. $TCS #sensex #fno,125,29,7,['sensex' 'fno'],[],#sensex
+sample_intraday_168,the_quant_desk,2026-06-24 10:50:43.562044+00:00,"short setup on BankNifty, watch 2030 today #intraday #fno",8,1,0,['intraday' 'fno'],[],#intraday
+sample_sensex_310,intraday_ninja,2026-06-24 03:04:43.553329+00:00,"uptrend intact on BankNifty, watch 1600 today #sensex #nse",8,1,0,['sensex' 'nse'],[],#sensex
+sample_intraday_196,fno_king,2026-06-24 09:21:43.562044+00:00,Nifty breakout above resistance. $WIPRO #intraday #sharemarket,91,20,7,['intraday' 'sharemarket'],[],#intraday
+sample_nifty50_194,priya_invests,2026-06-24 02:35:43.545561+00:00,"heavy selling on BankNifty, watch 960 today #nifty50 #fno",64,14,5,['nifty50' 'fno'],[],#nifty50
+sample_nifty50_535,marketguru_in,2026-06-24 10:32:43.545561+00:00,"$ITC near 900, uptrend intact #nifty50",19,5,1,['nifty50'],[],#nifty50
+sample_banknifty_217,trader_raj,2026-06-24 09:32:43.558493+00:00,"$ICICIBANK bearish divergence, target 1345 #banknifty",17,1,1,['banknifty'],[],#banknifty
+sample_intraday_2,the_quant_desk,2026-06-24 06:30:43.562044+00:00,"short setup on FinNifty, watch 2470 today #intraday #sharemarket",2,0,0,['intraday' 'sharemarket'],[],#intraday
+sample_nifty50_270,trader_raj,2026-06-24 08:54:43.545561+00:00,"momentum building 📈 on FinNifty, watch 1300 today #nifty50 #sharemarket",28,7,3,['nifty50' 'sharemarket'],[],#nifty50
+sample_sensex_36,priya_invests,2026-06-24 13:06:43.553329+00:00,FinNifty book profits. $RELIANCE #sensex #optionstrading,9,1,0,['sensex' 'optionstrading'],[],#sensex
+sample_sensex_198,fno_king,2026-06-24 11:26:43.553329+00:00,FinNifty wait for confirmation. $ITC #sensex #stockmarket,6,0,0,['sensex' 'stockmarket'],[],#sensex
+sample_intraday_420,the_quant_desk,2026-06-24 03:37:43.562044+00:00,"$BAJFINANCE near 1620, correction coming 📉 #intraday",3,0,0,['intraday'],[],#intraday
+sample_intraday_23,fno_king,2026-06-24 16:42:43.562044+00:00,"$AXISBANK near 2205, looking weak #intraday",5,0,0,['intraday'],[],#intraday
+sample_nifty50_134,nifty_bull,2026-06-24 14:02:43.545561+00:00,"$TATAMOTORS accumulate here, target 150 #nifty50",8,2,0,['nifty50'],[],#nifty50
+sample_intraday_164,the_quant_desk,2026-06-23 23:25:43.562044+00:00,"$BAJFINANCE bullish setup, target 465 #intraday",3,0,0,['intraday'],[],#intraday
+sample_sensex_185,trader_raj,2026-06-24 10:40:43.553329+00:00,"$TCS near 1425, buy the dip #sensex",24,1,0,['sensex'],[],#sensex
+sample_banknifty_403,swingtrader99,2026-06-24 01:43:43.558493+00:00,"$ADANIENT heavy selling, target 855 #banknifty",4,0,0,['banknifty'],[],#banknifty
+sample_banknifty_295,marketguru_in,2026-06-24 16:32:43.558493+00:00,Sensex target hit ✅. $WIPRO #banknifty #fno,67,13,4,['banknifty' 'fno'],[],#banknifty
+sample_banknifty_307,nifty_bull,2026-06-24 11:05:43.558493+00:00,BankNifty accumulate here. $WIPRO #banknifty #trading,32,6,1,['banknifty' 'trading'],[],#banknifty
+sample_nifty50_353,marketguru_in,2026-06-24 12:59:43.545561+00:00,"$SBIN expiry day volatility, target 905 #nifty50",178,47,4,['nifty50'],[],#nifty50
+sample_nifty50_201,intraday_ninja,2026-06-24 10:01:43.545561+00:00,"$SBIN bearish divergence, target 1430 #nifty50",0,0,0,['nifty50'],[],#nifty50
+sample_nifty50_367,marketguru_in,2026-06-24 04:44:43.545561+00:00,FinNifty wait for confirmation. $TCS #nifty50 #stockmarket,58,12,6,['nifty50' 'stockmarket'],[],#nifty50
+sample_sensex_442,intraday_ninja,2026-06-24 09:48:43.553329+00:00,Nifty strong buy 🚀. $ICICIBANK #sensex #nse,1,0,0,['sensex' 'nse'],[],#sensex
+sample_banknifty_374,swingtrader99,2026-06-24 10:32:43.558493+00:00,Nifty consolidating in a range. $TCS #banknifty #stockmarket,40,6,0,['banknifty' 'stockmarket'],[],#banknifty
+sample_intraday_396,marketguru_in,2026-06-23 21:42:43.562044+00:00,"$SBIN accumulate here, target 2425 #intraday",0,0,0,['intraday'],[],#intraday
+sample_nifty50_17,the_quant_desk,2026-06-24 05:27:43.545561+00:00,"bearish divergence on Nifty, watch 605 today #nifty50 #trading",453,110,38,['nifty50' 'trading'],[],#nifty50
+sample_banknifty_196,trader_raj,2026-06-24 13:10:43.558493+00:00,"$SBIN near 1350, looking weak #banknifty",6,0,0,['banknifty'],[],#banknifty
+sample_sensex_443,marketguru_in,2026-06-24 05:24:43.553329+00:00,"$ADANIENT near 1400, uptrend intact #sensex",97,15,5,['sensex'],[],#sensex
+sample_banknifty_316,nifty_bull,2026-06-24 10:09:43.558493+00:00,"$MARUTI accumulate here, target 1555 #banknifty",0,0,0,['banknifty'],[],#banknifty
+sample_nifty50_348,swingtrader99,2026-06-24 03:56:43.545561+00:00,"$TATAMOTORS heavy selling, target 390 #nifty50",22,3,0,['nifty50'],[],#nifty50
+sample_nifty50_200,intraday_ninja,2026-06-24 13:07:43.545561+00:00,"short setup on Sensex, watch 620 today #nifty50 #fno",0,0,0,['nifty50' 'fno'],[],#nifty50
+sample_sensex_435,chartmaster,2026-06-24 16:56:43.553329+00:00,"$SBIN uptrend intact, target 1265 #sensex",0,0,0,['sensex'],[],#sensex
+sample_sensex_534,trader_raj,2026-06-24 14:41:43.553329+00:00,BankNifty buy the dip. $SBIN #sensex #optionstrading,7,1,0,['sensex' 'optionstrading'],[],#sensex
+sample_nifty50_236,priya_invests,2026-06-24 13:35:43.545561+00:00,"$RELIANCE uptrend intact, target 1120 #nifty50",23,6,1,['nifty50'],[],#nifty50
+sample_sensex_209,swingtrader99,2026-06-23 23:23:43.553329+00:00,Sensex uptrend intact. $AXISBANK #sensex #trading,0,0,0,['sensex' 'trading'],[],#sensex
+sample_intraday_327,nifty_bull,2026-06-24 07:16:43.562044+00:00,"buy the dip on Sensex, watch 575 today #intraday #stockmarket",4,0,0,['intraday' 'stockmarket'],[],#intraday
+sample_sensex_129,nifty_bull,2026-06-24 02:44:43.553329+00:00,"heavy selling on Sensex, watch 2475 today #sensex #sharemarket",2,0,0,['sensex' 'sharemarket'],[],#sensex
+sample_banknifty_498,intraday_ninja,2026-06-24 08:05:43.558493+00:00,"$MARUTI looking weak, target 2180 #banknifty",58,13,6,['banknifty'],[],#banknifty
+sample_nifty50_428,fno_king,2026-06-24 08:14:43.545561+00:00,"$ICICIBANK looking weak, target 2350 #nifty50",0,0,0,['nifty50'],[],#nifty50
+sample_intraday_381,nifty_bull,2026-06-24 15:41:43.562044+00:00,"$WIPRO near 2080, uptrend intact #intraday",0,0,0,['intraday'],[],#intraday
+sample_nifty50_537,priya_invests,2026-06-24 05:28:43.545561+00:00,"$TCS near 2125, looking weak #nifty50",0,0,0,['nifty50'],[],#nifty50
+sample_intraday_161,swingtrader99,2026-06-23 20:39:43.562044+00:00,Sensex strong buy 🚀. $HDFCBANK #intraday #nse,0,0,0,['intraday' 'nse'],[],#intraday
+sample_banknifty_132,priya_invests,2026-06-24 10:19:43.558493+00:00,"$SBIN correction coming 📉, target 2175 #banknifty",7,0,0,['banknifty'],[],#banknifty
+sample_sensex_35,nifty_bull,2026-06-24 16:06:43.553329+00:00,"target hit ✅ on FinNifty, watch 900 today #sensex #stockmarket",8,2,0,['sensex' 'stockmarket'],[],#sensex
+sample_intraday_8,intraday_ninja,2026-06-24 08:25:43.562044+00:00,"$WIPRO near 1745, heavy selling #intraday",10,0,0,['intraday'],[],#intraday
+sample_intraday_44,trader_raj,2026-06-24 03:30:43.562044+00:00,"accumulate here on Sensex, watch 625 today #intraday #sharemarket",18,2,0,['intraday' 'sharemarket'],[],#intraday
+sample_intraday_307,marketguru_in,2026-06-24 03:24:43.562044+00:00,"$ICICIBANK target hit ✅, target 2130 #intraday",477,126,70,['intraday'],[],#intraday
+sample_banknifty_430,fno_king,2026-06-24 11:18:43.558493+00:00,"$TATAMOTORS strong buy 🚀, target 1600 #banknifty",71,10,1,['banknifty'],[],#banknifty
+sample_banknifty_140,the_quant_desk,2026-06-24 15:26:43.558493+00:00,"uptrend intact on FinNifty, watch 1680 today #banknifty #stockmarket",3,0,0,['banknifty' 'stockmarket'],[],#banknifty
+sample_intraday_227,chartmaster,2026-06-24 10:37:43.562044+00:00,Sensex heavy selling. $ICICIBANK #intraday #fno,190,49,13,['intraday' 'fno'],[],#intraday
+sample_banknifty_262,marketguru_in,2026-06-24 05:06:43.558493+00:00,Sensex momentum building 📈. $SBIN #banknifty #nse,3,0,0,['banknifty' 'nse'],[],#banknifty
+sample_nifty50_107,marketguru_in,2026-06-24 06:02:43.545561+00:00,"$WIPRO strong buy 🚀, target 295 #nifty50",30,8,2,['nifty50'],[],#nifty50
+sample_sensex_350,swingtrader99,2026-06-24 10:07:43.553329+00:00,"$ADANIENT expiry day volatility, target 750 #sensex",4,0,0,['sensex'],[],#sensex
+sample_intraday_235,nifty_bull,2026-06-24 07:03:43.562044+00:00,Nifty accumulate here. $BAJFINANCE #intraday #nse,30,4,3,['intraday' 'nse'],[],#intraday
+sample_sensex_157,nifty_bull,2026-06-24 04:49:43.553329+00:00,"$MARUTI near 430, short setup #sensex",61,4,2,['sensex'],[],#sensex
+sample_nifty50_75,nifty_bull,2026-06-24 08:27:43.545561+00:00,"breakout above resistance on Sensex, watch 670 today #nifty50 #stockmarket",17,4,0,['nifty50' 'stockmarket'],[],#nifty50
+sample_banknifty_193,intraday_ninja,2026-06-24 07:24:43.558493+00:00,"bullish setup on FinNifty, watch 1160 today #banknifty #fno",29,6,3,['banknifty' 'fno'],[],#banknifty
+sample_intraday_126,swingtrader99,2026-06-24 10:05:43.562044+00:00,Sensex target hit ✅. $MARUTI #intraday #stockmarket,16,2,2,['intraday' 'stockmarket'],[],#intraday
+sample_intraday_367,chartmaster,2026-06-24 01:33:43.562044+00:00,"momentum building 📈 on BankNifty, watch 890 today #intraday #nse",5,1,0,['intraday' 'nse'],[],#intraday
+sample_banknifty_437,trader_raj,2026-06-23 20:49:43.558493+00:00,"$ICICIBANK near 1195, consolidating in a range #banknifty",58,3,4,['banknifty'],[],#banknifty
+sample_nifty50_432,chartmaster,2026-06-24 01:12:43.545561+00:00,"uptrend intact on FinNifty, watch 400 today #nifty50 #fno",4,0,0,['nifty50' 'fno'],[],#nifty50
+sample_intraday_522,marketguru_in,2026-06-24 13:28:43.562044+00:00,"$SBIN near 2190, bearish divergence #intraday",42,10,6,['intraday'],[],#intraday
+sample_intraday_100,marketguru_in,2026-06-24 05:17:43.562044+00:00,"accumulate here on BankNifty, watch 1690 today #intraday #sharemarket",28,8,1,['intraday' 'sharemarket'],[],#intraday
+sample_intraday_71,intraday_ninja,2026-06-24 09:56:43.562044+00:00,FinNifty consolidating in a range. $ICICIBANK #intraday #trading,50,2,4,['intraday' 'trading'],[],#intraday
+sample_nifty50_242,intraday_ninja,2026-06-24 12:49:43.545561+00:00,"target hit ✅ on BankNifty, watch 675 today #nifty50 #fno",3,0,0,['nifty50' 'fno'],[],#nifty50
+sample_sensex_175,swingtrader99,2026-06-23 23:26:43.553329+00:00,"$MARUTI near 1480, breakout above resistance #sensex",16,1,0,['sensex'],[],#sensex
+sample_banknifty_280,the_quant_desk,2026-06-24 10:07:43.558493+00:00,"$AXISBANK strong buy 🚀, target 1230 #banknifty",22,5,2,['banknifty'],[],#banknifty
+sample_nifty50_425,the_quant_desk,2026-06-24 16:08:43.545561+00:00,"$ITC near 1900, strong buy 🚀 #nifty50",8,0,0,['nifty50'],[],#nifty50
+sample_sensex_256,marketguru_in,2026-06-24 03:25:43.553329+00:00,"लंबी अवधि के लिए अच्छा है on BankNifty, watch 920 today #sensex #nse",28,7,2,['sensex' 'nse'],[],#sensex
+sample_nifty50_525,priya_invests,2026-06-23 23:00:43.545561+00:00,"$TATAMOTORS correction coming 📉, target 2480 #nifty50",11,3,1,['nifty50'],[],#nifty50
+sample_nifty50_87,priya_invests,2026-06-24 10:43:43.545561+00:00,"$RELIANCE bullish setup, target 1055 #nifty50",4,0,0,['nifty50'],[],#nifty50
+sample_nifty50_76,marketguru_in,2026-06-24 04:08:43.545561+00:00,"bullish setup on BankNifty, watch 2470 today #nifty50 #sharemarket",53,7,5,['nifty50' 'sharemarket'],[],#nifty50
+sample_nifty50_40,trader_raj,2026-06-24 14:45:43.545561+00:00,"buy the dip on Sensex, watch 1225 today #nifty50 #optionstrading",2,0,0,['nifty50' 'optionstrading'],[],#nifty50
+sample_banknifty_487,nifty_bull,2026-06-24 15:26:43.558493+00:00,"$BAJFINANCE near 950, bullish setup #banknifty",33,9,4,['banknifty'],[],#banknifty
+sample_intraday_135,priya_invests,2026-06-24 05:06:43.562044+00:00,"$SBIN breakout above resistance, target 430 #intraday",5,0,0,['intraday'],[],#intraday
+sample_sensex_450,trader_raj,2026-06-23 21:28:43.553329+00:00,"$ITC correction coming 📉, target 1470 #sensex",5,0,0,['sensex'],[],#sensex
+sample_banknifty_525,nifty_bull,2026-06-24 11:05:43.558493+00:00,"uptrend intact on Nifty, watch 195 today #banknifty #sharemarket",54,7,4,['banknifty' 'sharemarket'],[],#banknifty
+sample_sensex_501,intraday_ninja,2026-06-23 23:40:43.553329+00:00,"$TCS target hit ✅, target 595 #sensex",36,4,2,['sensex'],[],#sensex
+sample_intraday_459,trader_raj,2026-06-24 04:25:43.562044+00:00,"$ITC buy the dip, target 155 #intraday",19,4,1,['intraday'],[],#intraday
+sample_sensex_503,trader_raj,2026-06-24 10:15:43.553329+00:00,"strong buy 🚀 on BankNifty, watch 2190 today #sensex #fno",57,8,6,['sensex' 'fno'],[],#sensex
+sample_banknifty_159,marketguru_in,2026-06-24 14:03:43.558493+00:00,"$ITC wait for confirmation, target 1565 #banknifty",19,3,0,['banknifty'],[],#banknifty
+sample_banknifty_520,priya_invests,2026-06-24 14:17:43.558493+00:00,"$HDFCBANK near 1060, book profits #banknifty",5,1,0,['banknifty'],[],#banknifty
+sample_banknifty_117,fno_king,2026-06-24 11:55:43.558493+00:00,Nifty strong buy 🚀. $ADANIENT #banknifty #trading,30,8,2,['banknifty' 'trading'],[],#banknifty
+sample_intraday_186,marketguru_in,2026-06-24 09:13:43.562044+00:00,"target hit ✅ on Nifty, watch 1180 today #intraday #stockmarket",5,0,0,['intraday' 'stockmarket'],[],#intraday
+sample_intraday_376,intraday_ninja,2026-06-24 15:15:43.562044+00:00,"$TCS near 445, uptrend intact #intraday",0,0,0,['intraday'],[],#intraday
+sample_intraday_254,marketguru_in,2026-06-24 08:31:43.562044+00:00,"$BAJFINANCE near 2430, uptrend intact #intraday",14,4,1,['intraday'],[],#intraday
+sample_banknifty_388,chartmaster,2026-06-24 03:48:43.558493+00:00,"correction coming 📉 on Nifty, watch 905 today #banknifty #stockmarket",5,1,0,['banknifty' 'stockmarket'],[],#banknifty
+sample_intraday_130,fno_king,2026-06-24 01:20:43.562044+00:00,"heavy selling on Nifty, watch 2200 today #intraday #stockmarket",19,5,0,['intraday' 'stockmarket'],[],#intraday
+sample_intraday_404,nifty_bull,2026-06-24 16:22:43.562044+00:00,"$AXISBANK near 1600, heavy selling #intraday",18,4,1,['intraday'],[],#intraday
+sample_sensex_173,intraday_ninja,2026-06-24 11:47:43.553329+00:00,"$RELIANCE लंबी अवधि के लिए अच्छा है, target 315 #sensex",94,16,8,['sensex'],[],#sensex
+sample_sensex_62,trader_raj,2026-06-24 01:12:43.553329+00:00,"$ITC breaking support, target 2270 #sensex",50,11,6,['sensex'],[],#sensex
+sample_banknifty_417,priya_invests,2026-06-24 11:55:43.558493+00:00,"$AXISBANK near 1650, strong buy 🚀 #banknifty",1,0,0,['banknifty'],[],#banknifty
+sample_intraday_356,the_quant_desk,2026-06-24 02:11:43.562044+00:00,Sensex strong buy 🚀. $TCS #intraday #optionstrading,2,0,0,['intraday' 'optionstrading'],[],#intraday
+sample_banknifty_416,nifty_bull,2026-06-24 07:01:43.558493+00:00,"$RELIANCE near 1775, buy the dip #banknifty",14,1,0,['banknifty'],[],#banknifty
+sample_nifty50_47,priya_invests,2026-06-24 02:38:43.545561+00:00,"target hit ✅ on FinNifty, watch 225 today #nifty50 #sharemarket",93,24,12,['nifty50' 'sharemarket'],[],#nifty50

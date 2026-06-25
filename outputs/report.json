@@ -1,0 +1,103 @@
+{
+  "n_tweets": 2193,
+  "market_signal": {
+    "signal": 0.156,
+    "ci_low": 0.1427,
+    "ci_high": 0.1717,
+    "direction": "bullish",
+    "n": 2193
+  },
+  "hashtag_sentiment": {
+    "banknifty": 0.166,
+    "intraday": 0.154,
+    "sensex": 0.164,
+    "nifty50": 0.138,
+    "optionstrading": 0.045,
+    "fno": 0.08,
+    "stockmarket": 0.108,
+    "trading": 0.085,
+    "nse": 0.123
+  },
+  "top_terms": [
+    [
+      "banknifty",
+      0.0499
+    ],
+    [
+      "sensex",
+      0.0489
+    ],
+    [
+      "target",
+      0.0455
+    ],
+    [
+      "near",
+      0.0401
+    ],
+    [
+      "intraday",
+      0.0382
+    ],
+    [
+      "nifty50",
+      0.0382
+    ],
+    [
+      "today",
+      0.0381
+    ],
+    [
+      "watch",
+      0.0351
+    ],
+    [
+      "buy",
+      0.0262
+    ],
+    [
+      "setup",
+      0.0239
+    ],
+    [
+      "nifty",
+      0.0239
+    ],
+    [
+      "finnifty",
+      0.0235
+    ],
+    [
+      "optionstrading",
+      0.0216
+    ],
+    [
+      "fno",
+      0.0206
+    ],
+    [
+      "hit",
+      0.0205
+    ],
+    [
+      "stockmarket",
+      0.0205
+    ],
+    [
+      "trading",
+      0.0202
+    ],
+    [
+      "nse",
+      0.0187
+    ],
+    [
+      "itc",
+      0.0164
+    ],
+    [
+      "buy dip",
+      0.0163
+    ]
+  ]
+}
